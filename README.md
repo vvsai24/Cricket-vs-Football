@@ -2,6 +2,14 @@
 
 A self-initiated case study examining whether and how Indian football (ISL / I-League) can build a sustainable revenue base in a market structurally dominated by cricket.
 
+## Repo structure
+
+- `README.md` — case study writeup (this file)
+- `data/` — source CSVs (`sports_economy_fy24`, `ipl_vs_isl_5yr`) and `sources.md`
+- `notebooks/01_sports_economy_sizing.ipynb` — revenue decomposition + global-share comparison
+- `notebooks/02_ipl_vs_isl_benchmark.ipynb` — viewership vs monetisation gap projection
+- `charts/` — `revenue_decomposition.png`, `ipl_vs_isl_growth.png`
+
 ## Context
 
 Indian sports media revenue crossed ₹13,000 crore in 2023. Cricket accounted for around 85% of that. The IPL alone generates ₹6,138 crore annually in media rights — roughly ₹47 Cr per match, second only to the NFL globally. Football, by comparison, runs at a fraction: the ISL's 2024 media rights deal with Viacom18 is reportedly under ₹450 Cr over five years.
